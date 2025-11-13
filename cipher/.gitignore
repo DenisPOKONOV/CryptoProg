@@ -1,0 +1,7 @@
+*.o
+cipher
+*.enc
+*.dec
+*.d
+.DS_Store
+*.swp

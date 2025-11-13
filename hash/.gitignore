@@ -1,0 +1,5 @@
+*.o
+hash
+*.d
+.DS_Store
+*.swp
