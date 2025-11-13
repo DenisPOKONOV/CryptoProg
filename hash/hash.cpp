@@ -2,7 +2,7 @@
 #include <fstream>
 #include <string>
 #include <cryptopp/cryptlib.h>
-#include <cryptopp/sha256.h>
+#include <cryptopp/sha.h>  // Изменили с sha256.h на sha.h
 #include <cryptopp/hex.h>
 #include <cryptopp/files.h>
 
@@ -23,7 +23,7 @@ int main(int argc, char* argv[]) {
         string digest;
         
         // Вычисление хэша файла
-        FileSource file(filename.c_str(), true, 
+        FileSource fileSource(filename.c_str(), true, 
                        new HashFilter(hash,
                            new HexEncoder(
                                new StringSink(digest)
